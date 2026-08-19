@@ -1,0 +1,9 @@
+{
+  "name": "simple-shop",
+  "version": "1.0.0",
+  "description": "Minimal single-page shop demo: product list, cart, order submit.",
+  "scripts": {
+    "test": "node --test test/shop.test.js"
+  },
+  "license": "MIT"
+}
